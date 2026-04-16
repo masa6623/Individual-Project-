@@ -1,0 +1,32 @@
+# Raw sequencing data
+raw_data/
+*.fastq
+*.fastq.gz
+*.fasta
+*.fa
+
+# Alignment files
+*.bam
+*.sam
+*.bai
+*.fai
+
+# Assembly files
+*.contigs
+*.scaffolds
+
+# Intermediate outputs
+*.tmp
+*.log
+*.out
+*.err
+
+# Archives
+*.tar.gz
+*.zip
+
+# UPPMAX
+slurm-*.out
+
+# System files
+.DS_Store
